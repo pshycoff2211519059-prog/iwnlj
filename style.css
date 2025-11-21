@@ -1,0 +1,13 @@
+.img{
+    display: flex;
+    justify-content: end;
+    background-repeat: no-repeat;
+
+}
+h2{
+    background-color:rgb(204, 204, 255);
+}
+table{
+    width: 500px;
+ 
+}
